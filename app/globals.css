@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f5f3e6; /* soft cream */
+  --foreground: #111827; /* charcoal */
+
+  --brand-forest: #0b3b32;
+  --brand-forest-soft: #145a44;
+  --brand-cream: #f5f3e6;
+  --brand-gold: #d4a857;
+  --brand-charcoal: #111827;
+  --brand-muted: #4b5563;
+  --brand-surface: #ffffff;
+  --brand-surface-soft: #f3f4f6;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --color-brand-forest: var(--brand-forest);
+  --color-brand-forest-soft: var(--brand-forest-soft);
+  --color-brand-cream: var(--brand-cream);
+  --color-brand-gold: var(--brand-gold);
+  --color-brand-charcoal: var(--brand-charcoal);
+  --color-brand-muted: var(--brand-muted);
+  --color-brand-surface: var(--brand-surface);
+  --color-brand-surface-soft: var(--brand-surface-soft);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
